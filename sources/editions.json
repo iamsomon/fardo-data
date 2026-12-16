@@ -70,5 +70,14 @@
     "records": 6236,
     "sha256": "e083775c6680980f403861a0a5ab7482183ef8411da5020d0115027fb697e066",
     "inputSHA256": "0825e0ada23d4202b80da41b03620421634b89f2ec276ff8064111a8cb2fd8bc"
+  },
+  "q_ru": {
+    "publisher": "QuranEnc.com",
+    "version": "1.0.1",
+    "rights": "https://quranenc.com/en/browse/russian_rwwad/1#terms",
+    "source": "https://quranenc.com/api/v1/translation/sura/russian_rwwad/{sura}",
+    "records": 6236,
+    "sha256": "0a6f3e2851fb848d9841a122255068de0887e46550dc72e5206907064aa12bbd",
+    "inputSHA256": "b42e1fb6d87a7cff6c7508a1ed03c13dd09dc9265a0faf6ebed98fa370e5c271"
   }
 }

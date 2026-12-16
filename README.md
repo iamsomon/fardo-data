@@ -5,7 +5,7 @@ Offline reading and geographic data for Fardo. The signed manifest points to a c
 ## Catalog
 
 - [Quran](content/quran) · Tanzil Project, Uthmani 1.1. [Original notice](sources/tanzil.txt). The separate index uses [Tanzil metadata](https://tanzil.net/res/text/metadata/quran-data.xml) with localized titles and converted offsets. Display the Arabic original unchanged.
-- [Translations of meanings](content/quran/meanings) · Rowwad Translation Center, [QuranEnc.com](https://quranenc.com/en/home). English 1.0.22, Tajik 1.0.2 and Uzbek 1.0.4. Text and footnotes retained.
+- [Translations of meanings](content/quran/meanings) · Rowwad Translation Center, [QuranEnc.com](https://quranenc.com/en/home). English 1.0.22, Russian 1.0.1, Tajik 1.0.2 and Uzbek 1.0.4. Text and footnotes retained.
 - [Hadith](content/hadith) · [HadeethEnc.com](https://hadeethenc.com/en). Arabic and four translated selections from 2026-12-16. The original Arabic revision is recorded per entry. Only matched bilingual records are included. These selections do not constitute complete collections.
 - [Edition inventory](sources/editions.json) · Publisher terms govern each edition. Preserve all content and version information, credit the publisher, report corrections directly to the respective publisher, keep translations current and never combine them with inappropriate advertisements.
 - [Cities](content/geography/cities) · [GeoNames](https://www.geonames.org/) adapted for offline search, CC BY 4.0. [Source registry](sources/registry.json) and [Unicode CLDR notice](sources/Unicode.txt).

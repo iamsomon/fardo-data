@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 2026121601,
-  "minBuild": 7,
+  "revision": 2026121602,
+  "minBuild": 8,
   "files": [
     {
       "path": "content/quran/index/0a64d75ac87887b5/chapters.json",
@@ -59,6 +59,11 @@
       "sha256": "c93b81a90a1fae4b695a5aaf59228a88c02bd743fab83366612cc7677331d4db"
     },
     {
+      "path": "content/quran/meanings/ru/0a6f3e2851fb848d/q_ru.gz",
+      "size": 392118,
+      "sha256": "0a6f3e2851fb848d9841a122255068de0887e46550dc72e5206907064aa12bbd"
+    },
+    {
       "path": "content/quran/meanings/tg/d814e760339296b2/q_tg.gz",
       "size": 459571,
       "sha256": "d814e760339296b25ab4dd0b076ac9e0ce97cabe1a4b7f140c052110e8a8b678"
@@ -89,5 +94,5 @@
       "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
     }
   ],
-  "signature": "F0pnlYyfyC6aykasaUS348dN1KW7DtqXVj2sZ/QsDVZbVfDE7sxOqOVFIhN8+xFpwCXqQdyCVSeHap5oYjDnBQ=="
+  "signature": "rrnoPQY7M5ZyHFVunn6rjbevl76JSDYblH9DWjthbPS0bsBZ3z51JDaaa5QISvS4P+OB0KtoY8sqT4GP2WDuDg=="
 }

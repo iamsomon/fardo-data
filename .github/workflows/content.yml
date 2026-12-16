@@ -1,0 +1,73 @@
+name: Check public content
+on:
+  schedule:
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [manifest.json, sources/**, content/**, .github/workflows/content.yml]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Fetch this public data revision
+        run: |
+          git init -q
+          git fetch --depth=1 https://github.com/iamsomon/fardo-data.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Validate files and compare publisher revisions
+        shell: python
+        run: |
+          import hashlib, json, re, subprocess, time
+          from pathlib import Path
+          
+          manifest = json.loads(Path("manifest.json").read_bytes())
+          sources = json.loads(Path("sources/editions.json").read_bytes())
+          failures = []
+          def fetch(url, limit, headers=()):
+              return subprocess.check_output(["curl", "--fail", "--silent", "--show-error",
+                  "--proto", "=https", "--max-time", "50", "--max-filesize", str(limit),
+                  "--retry", "2", "--retry-max-time", "90", *headers, url])
+          
+          for item in manifest["files"]:
+              path = item["path"]
+              if not re.fullmatch(r"content/[a-z0-9_/-]+[.](gz|bin|json|xml|txt|mp3)", path):
+                  raise ValueError("Unexpected path")
+              data = Path(path).read_bytes()
+              if len(data) != item["size"] or hashlib.sha256(data).hexdigest() != item["sha256"]:
+                  raise ValueError("Catalog mismatch: " + path)
+              name = Path(path).stem
+              if name in sources and item["sha256"] != sources[name]["sha256"]:
+                  raise ValueError("Edition mismatch: " + name)
+          print("Validated", len(manifest["files"]), "content objects")
+          translations = {"q_en":"english_rwwad","q_ru":"russian_rwwad","q_tg":"tajik_arifi","q_uz":"uzbek_rwwad"}
+          tags = {"ar":"6acf5e66-41728d","ru":"6a3d9fab-2756bb","en":"6a1eeea9-1eb137","tg":"6b1b1dd7-adeb9","uz":"6a3da15f-6f635"}
+          for name in sorted(sources):
+              try:
+                  time.sleep(1)
+                  if name in translations:
+                      html = fetch("https://quranenc.com/en/browse/"+translations[name]+"/1", 5000000).decode()
+                      version = re.search(r'data-ref="hero-ver">V([0-9.]+)<', html)
+                      if not version or version[1] != sources[name]["version"]:
+                          failures.append(name+" version needs editorial review")
+                  else:
+                      lang = name[2:]
+                      url = "https://hadeethenc.com/downloads/sqlite/"+lang+".sqlite.zip"
+                      blob = fetch(url, 16000000, ("-H", 'If-None-Match: "'+tags[lang]+'"', "-w", "%{http_code}"))
+                      if blob[-3:] != b"304" and (blob[-3:] != b"200" or hashlib.sha256(blob[:-3]).hexdigest() != sources[name]["inputSHA256"]):
+                          failures.append(name+" archive needs editorial review")
+              except Exception as exc:
+                  failures.append(name+" unavailable: "+type(exc).__name__)
+          try:
+              rates = fetch("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", 64000)
+              local = next(Path(f["path"]).read_bytes() for f in manifest["files"] if f["path"].endswith("/rates.xml"))
+              if rates != local:
+                  print("::notice::ECB rates changed. Review the observation date before signing.")
+          except Exception:
+              failures.append("Exchange feed unavailable")
+          for issue in failures:
+              print("::warning::"+issue)
+          if failures:
+              raise SystemExit("Review flagged sources. The public catalog was left unchanged.")

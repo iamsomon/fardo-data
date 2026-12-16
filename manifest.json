@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "sources/registry.json",
+      "size": 581,
+      "sha256": "c564246df39a2e470d52969e21d2b41e9a5cc10b4503ff0384530fbc6837b7d9"
+    }
+  ]
+}

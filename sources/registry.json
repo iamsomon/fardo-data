@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "category": "geography",
+  "attribution": "GeoNames",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "sources": [
+    {
+      "id": "geonames-cities1000",
+      "url": "https://download.geonames.org/export/dump/cities1000.zip",
+      "sha256": "b0ebcae250ab8d7601cef60d6256a06b3b388124047f6521ae2e3c9ca52fcdb9"
+    },
+    {
+      "id": "geonames-alternateNamesV2",
+      "url": "https://download.geonames.org/export/dump/alternateNamesV2.zip",
+      "sha256": "277e2a072fd73d3d6d42b9b3cb5e96193c9c62a2fa668b24e625a00fa20a7782"
+    }
+  ]
+}

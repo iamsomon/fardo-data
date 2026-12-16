@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 2026121602,
+  "revision": 2026121603,
   "minBuild": 8,
   "files": [
     {
@@ -74,9 +74,9 @@
       "sha256": "e083775c6680980f403861a0a5ab7482183ef8411da5020d0115027fb697e066"
     },
     {
-      "path": "content/finance/ecb/53d694129663f23e/rates.xml",
+      "path": "content/finance/ecb/9079023569d01b17/rates.xml",
       "size": 1546,
-      "sha256": "53d694129663f23e34cac2f949c5a5767cc85141eadd098bd7001fc7cfdbd52c"
+      "sha256": "9079023569d01b17d18e19ad20e23995c89002fd50b53e734262e1b8aa3b47e2"
     },
     {
       "path": "content/library/ca3d163bab055381/reviewed.json",
@@ -94,5 +94,5 @@
       "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
     }
   ],
-  "signature": "rrnoPQY7M5ZyHFVunn6rjbevl76JSDYblH9DWjthbPS0bsBZ3z51JDaaa5QISvS4P+OB0KtoY8sqT4GP2WDuDg=="
+  "signature": "A5/s1xOZqNnK3eisctgkEpY6v/XvNx2LLBJJqRfn7EwCXrh3oc4iGMUzRkVCfYOPnD21V8TRyXXtp/802NuiCg=="
 }

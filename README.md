@@ -1,0 +1,16 @@
+# Fardo data
+
+Offline reading and geographic data for Fardo. The signed manifest points to a complete revision. A path includes the beginning of the file digest. Never replace a file in place. Stage approved editions locally, verify every record and issue a new signed revision. Keep previous files for older readers. Changes to the branch without a new signed manifest do not reach the app.
+
+## Catalog
+
+- [Quran](content/quran) · Tanzil Project, Uthmani 1.1. [Original notice](sources/tanzil.txt). The separate index uses [Tanzil metadata](https://tanzil.net/res/text/metadata/quran-data.xml) with localized titles and converted offsets. Display the Arabic original unchanged.
+- [Translations of meanings](content/quran/meanings) · Rowwad Translation Center, [QuranEnc.com](https://quranenc.com/en/home). English 1.0.22, Tajik 1.0.2 and Uzbek 1.0.4. Text and footnotes retained.
+- [Hadith](content/hadith) · [HadeethEnc.com](https://hadeethenc.com/en). Arabic and four translated selections from 2026-12-16. The original Arabic revision is recorded per entry. Only matched bilingual records are included. These selections do not constitute complete collections.
+- [Edition inventory](sources/editions.json) · Publisher terms govern each edition. Preserve all content and version information, credit the publisher, report corrections directly to the respective publisher, keep translations current and never combine them with inappropriate advertisements.
+- [Cities](content/geography/cities) · [GeoNames](https://www.geonames.org/) adapted for offline search, CC BY 4.0. [Source registry](sources/registry.json) and [Unicode CLDR notice](sources/Unicode.txt).
+- [Coastlines](content/geography/coast) · Made with [Natural Earth](https://www.naturalearthdata.com/), public domain. Simplified land at 1:110m. No borders.
+- [Exchange rates](content/finance/ecb) · European Central Bank, [free daily reference data](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml). For information only. The client calculates cross rates. [Terms](https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html).
+- [Prayer tables](content/prayer) and [supplementary reading](content/library) · Only approved records may be indexed. An empty index means no approved supplemental packs for that category.
+
+Binary names ending in .gz use gzip. Each reading file contains UTF-8 JSON. Cities use SQLite. The manifest contains byte sizes and full SHA-256 digests. This repository distributes public data only.

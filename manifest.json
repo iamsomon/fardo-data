@@ -1,10 +1,93 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
+  "revision": 2026121601,
+  "minBuild": 7,
   "files": [
     {
-      "path": "sources/registry.json",
-      "size": 581,
-      "sha256": "c564246df39a2e470d52969e21d2b41e9a5cc10b4503ff0384530fbc6837b7d9"
+      "path": "content/quran/index/0a64d75ac87887b5/chapters.json",
+      "size": 8106,
+      "sha256": "0a64d75ac87887b568025d8a5290a444c6c4c9f8b289b292eef049de6b127e96"
+    },
+    {
+      "path": "content/geography/cities/71e5c9ddefdddf78/cities.gz",
+      "size": 18990961,
+      "sha256": "71e5c9ddefdddf78ffc1e3b7124e193e5adcda7fe5de6084a19cfd1344438442"
+    },
+    {
+      "path": "content/geography/cities/38207195b5948c0b/cities.json",
+      "size": 432,
+      "sha256": "38207195b5948c0bfb507a8972f5357844a9d15c9b13fd52d9789d7d56793b8a"
+    },
+    {
+      "path": "content/geography/coast/2f08e52188e514d2/coast.bin",
+      "size": 20828,
+      "sha256": "2f08e52188e514d2350f971205ab4eb8f478c28161314e7eb8951e00550e07ec"
+    },
+    {
+      "path": "content/hadith/ar/1998a15c01c524c9/h_ar.gz",
+      "size": 3939754,
+      "sha256": "1998a15c01c524c9c2f035454f1e63794190d829c08763195983a39de1b8eb2d"
+    },
+    {
+      "path": "content/hadith/en/543967d50eed32c0/h_en.gz",
+      "size": 1755219,
+      "sha256": "543967d50eed32c005c241485f9f09ad4880803f380ebec602ff0c6e11a29cfb"
+    },
+    {
+      "path": "content/hadith/ru/fd568756c41020d1/h_ru.gz",
+      "size": 2330870,
+      "sha256": "fd568756c41020d18985e811ca90dd9ca39570ccb35ba03007e38a0a978fef04"
+    },
+    {
+      "path": "content/hadith/tg/1620e9409992b236/h_tg.gz",
+      "size": 634679,
+      "sha256": "1620e9409992b236da51a6e7a0b205a2f5807b8671505a96df92c9238703d724"
+    },
+    {
+      "path": "content/hadith/uz/c00fc96b4536b34f/h_uz.gz",
+      "size": 406289,
+      "sha256": "c00fc96b4536b34fe38ffb073cb27254574d885f26daa54a2941941446782a68"
+    },
+    {
+      "path": "content/quran/index/89e18e258df8e7c5/mushaf.json",
+      "size": 19210,
+      "sha256": "89e18e258df8e7c54c24d9d0b6d067caaa149c51515cd76e5f35aa3a3d546f0c"
+    },
+    {
+      "path": "content/quran/meanings/en/c93b81a90a1fae4b/q_en.gz",
+      "size": 419442,
+      "sha256": "c93b81a90a1fae4b695a5aaf59228a88c02bd743fab83366612cc7677331d4db"
+    },
+    {
+      "path": "content/quran/meanings/tg/d814e760339296b2/q_tg.gz",
+      "size": 459571,
+      "sha256": "d814e760339296b25ab4dd0b076ac9e0ce97cabe1a4b7f140c052110e8a8b678"
+    },
+    {
+      "path": "content/quran/meanings/uz/e083775c6680980f/q_uz.gz",
+      "size": 361403,
+      "sha256": "e083775c6680980f403861a0a5ab7482183ef8411da5020d0115027fb697e066"
+    },
+    {
+      "path": "content/finance/ecb/53d694129663f23e/rates.xml",
+      "size": 1546,
+      "sha256": "53d694129663f23e34cac2f949c5a5767cc85141eadd098bd7001fc7cfdbd52c"
+    },
+    {
+      "path": "content/library/ca3d163bab055381/reviewed.json",
+      "size": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "content/prayer/ca3d163bab055381/schedules.json",
+      "size": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "content/quran/ar/bf4f57b968d03f41/uthmani.txt",
+      "size": 1370878,
+      "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
     }
-  ]
+  ],
+  "signature": "F0pnlYyfyC6aykasaUS348dN1KW7DtqXVj2sZ/QsDVZbVfDE7sxOqOVFIhN8+xFpwCXqQdyCVSeHap5oYjDnBQ=="
 }

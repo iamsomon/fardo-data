@@ -1,0 +1,74 @@
+{
+  "h_ar": {
+    "publisher": "HadeethEnc.com",
+    "version": "2026-12-16",
+    "rights": "https://hadeethenc.com/en#terms",
+    "source": "https://hadeethenc.com/en/browse/download/ar/sqlite",
+    "records": 3582,
+    "sha256": "1998a15c01c524c9c2f035454f1e63794190d829c08763195983a39de1b8eb2d",
+    "inputSHA256": "1d5a2b5e89c07903550883af37a29f720e291eb8ca1ab28121bb0e7437fb6c70"
+  },
+  "h_ru": {
+    "publisher": "HadeethEnc.com",
+    "version": "2026-12-16",
+    "rights": "https://hadeethenc.com/en#terms",
+    "source": "https://hadeethenc.com/en/browse/download/ru/sqlite",
+    "records": 2222,
+    "sha256": "fd568756c41020d18985e811ca90dd9ca39570ccb35ba03007e38a0a978fef04",
+    "inputSHA256": "818f7a7b617c229199e465af921cbd4929fa5476819cffa95c330cd790b0c325"
+  },
+  "h_en": {
+    "publisher": "HadeethEnc.com",
+    "version": "2026-12-16",
+    "rights": "https://hadeethenc.com/en#terms",
+    "source": "https://hadeethenc.com/en/browse/download/en/sqlite",
+    "records": 2326,
+    "sha256": "543967d50eed32c005c241485f9f09ad4880803f380ebec602ff0c6e11a29cfb",
+    "inputSHA256": "d428fb67eabbce2fd9ad2dbe8f45d55241ba26441aa06d3d716220ca30bb0a2b"
+  },
+  "h_tg": {
+    "publisher": "HadeethEnc.com",
+    "version": "2026-12-16",
+    "rights": "https://hadeethenc.com/en#terms",
+    "source": "https://hadeethenc.com/en/browse/download/tg/sqlite",
+    "records": 603,
+    "sha256": "1620e9409992b236da51a6e7a0b205a2f5807b8671505a96df92c9238703d724",
+    "inputSHA256": "b53ba5f0948aada24b0be6526b423de8925f96611d545f88667214eb0415caba"
+  },
+  "h_uz": {
+    "publisher": "HadeethEnc.com",
+    "version": "2026-12-16",
+    "rights": "https://hadeethenc.com/en#terms",
+    "source": "https://hadeethenc.com/en/browse/download/uz/sqlite",
+    "records": 420,
+    "sha256": "c00fc96b4536b34fe38ffb073cb27254574d885f26daa54a2941941446782a68",
+    "inputSHA256": "6535488b55573d5e0331664b8f994bc871b443fd7afcb007ad2f9fa5f131de59"
+  },
+  "q_en": {
+    "publisher": "QuranEnc.com",
+    "version": "1.0.22",
+    "rights": "https://quranenc.com/en/home#terms",
+    "source": "https://quranenc.com/en/home/d/sqlite/english_rwwad",
+    "records": 6236,
+    "sha256": "c93b81a90a1fae4b695a5aaf59228a88c02bd743fab83366612cc7677331d4db",
+    "inputSHA256": "40cbefe5caf3fc83724049710d0cbbb23f71fc88298fe557f62779594a84c4bc"
+  },
+  "q_tg": {
+    "publisher": "QuranEnc.com",
+    "version": "1.0.2",
+    "rights": "https://quranenc.com/en/home#terms",
+    "source": "https://quranenc.com/en/home/d/sqlite/tajik_arifi",
+    "records": 6236,
+    "sha256": "d814e760339296b25ab4dd0b076ac9e0ce97cabe1a4b7f140c052110e8a8b678",
+    "inputSHA256": "e6ffd637c51de9673328b62c004625fc0b5591227cffd031acbf17a1fde6e3be"
+  },
+  "q_uz": {
+    "publisher": "QuranEnc.com",
+    "version": "1.0.4",
+    "rights": "https://quranenc.com/en/home#terms",
+    "source": "https://quranenc.com/en/home/d/sqlite/uzbek_rwwad",
+    "records": 6236,
+    "sha256": "e083775c6680980f403861a0a5ab7482183ef8411da5020d0115027fb697e066",
+    "inputSHA256": "0825e0ada23d4202b80da41b03620421634b89f2ec276ff8064111a8cb2fd8bc"
+  }
+}

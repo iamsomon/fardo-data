@@ -4,6 +4,15 @@ Offline reading and geographic data for Fardo. The signed manifest points to a c
 
 ## Catalog
 
+A single signed schema 3 manifest covers every active object. Minimum app build 26. The app verifies the signature and object digests before activating the revision. The offline copy uses exactly the same files.
+
+- [Academy](content/library/academy) · Three course levels and lesson order keyed by HadeethEnc categories.
+- [Library](content/library/shelves) · Reading tracks, category labels, history, encyclopedia, hadith and dua navigation.
+- [Ramadan](content/library/ramadan) · Daily Quran ranges, reading selections and full-month fallback order.
+- [Quizzes](content/library/quizzes) · Stable question IDs, chapter numbers, exercise types and categories. Answers are derived from the verified Quran index.
+- [Assistant](content/library/assistant) · Search terms and pointers to approved editions. No user messages or server instructions.
+- [Languages](content/library/languages) · Arabic, English, Russian, Tajik and Uzbek interface text and month names.
+
 - [Quran](content/quran) · Tanzil Project, Uthmani 1.1. [Original notice](sources/tanzil.txt). The separate index uses [Tanzil metadata](https://tanzil.net/res/text/metadata/quran-data.xml) with localized titles and converted offsets. Display the Arabic original unchanged.
 - [Translations of meanings](content/quran/meanings) · Rowwad Translation Center, [QuranEnc.com](https://quranenc.com/en/home). English 1.0.22, Russian 1.0.1, Tajik 1.0.2 and Uzbek 1.0.4. Text and footnotes retained.
 - [Hadith](content/hadith) · [HadeethEnc.com](https://hadeethenc.com/en). Arabic and four translated selections from 2026-12-16. The original Arabic revision is recorded per entry. Only matched bilingual records are included. These selections do not constitute complete collections.

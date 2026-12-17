@@ -1,8 +1,18 @@
 {
-  "schemaVersion": 2,
-  "revision": 2026121603,
-  "minBuild": 8,
+  "schemaVersion": 3,
+  "revision": 2026121802,
+  "minBuild": 26,
   "files": [
+    {
+      "path": "content/library/academy/ee5adf7483826c9c/academy.json",
+      "size": 1832,
+      "sha256": "ee5adf7483826c9c3f2365ba1e1224923d92474779585ea5fa51098246d5f4f8"
+    },
+    {
+      "path": "content/library/assistant/3d000ef7eab2f9b3/assistant.json",
+      "size": 15889,
+      "sha256": "3d000ef7eab2f9b3c3bcbda4dfc4dc6df408026e7eb489378c1022241b17fd41"
+    },
     {
       "path": "content/quran/index/0a64d75ac87887b5/chapters.json",
       "size": 8106,
@@ -74,6 +84,16 @@
       "sha256": "e083775c6680980f403861a0a5ab7482183ef8411da5020d0115027fb697e066"
     },
     {
+      "path": "content/library/quizzes/89f21d431ba13f27/quizzes.json",
+      "size": 30738,
+      "sha256": "89f21d431ba13f27d83c486ff493937c31af50687006fa354f7164bfb7667e20"
+    },
+    {
+      "path": "content/library/ramadan/cace6f5b376b74a4/ramadan.json",
+      "size": 2180,
+      "sha256": "cace6f5b376b74a41a50c7f7c68ffcb660152e71292b424a35ca698a13be70be"
+    },
+    {
       "path": "content/finance/ecb/9079023569d01b17/rates.xml",
       "size": 1546,
       "sha256": "9079023569d01b17d18e19ad20e23995c89002fd50b53e734262e1b8aa3b47e2"
@@ -89,10 +109,40 @@
       "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
     },
     {
+      "path": "content/library/shelves/d95c4f2c1cf3b0fb/shelves.json",
+      "size": 7819,
+      "sha256": "d95c4f2c1cf3b0fb2567a281db0871a2b2c586934054c76674c94eb8337244d2"
+    },
+    {
+      "path": "content/library/languages/ar/fdd7e664bb624814/ui_ar.json",
+      "size": 37581,
+      "sha256": "fdd7e664bb624814d12c44e8066eb565d146e9599c81125816c2a2d6b73f3898"
+    },
+    {
+      "path": "content/library/languages/en/77caa819ce4de6f9/ui_en.json",
+      "size": 29441,
+      "sha256": "77caa819ce4de6f95dcfd3e16822400e81f9f332f1e9f7af355f0536ada63d99"
+    },
+    {
+      "path": "content/library/languages/ru/e27e64c7583a1b45/ui_ru.json",
+      "size": 43526,
+      "sha256": "e27e64c7583a1b45105a8c632207a7833ccf29120dfd41edac1d324b6cc4a02f"
+    },
+    {
+      "path": "content/library/languages/tg/d7b307afe4a7af77/ui_tg.json",
+      "size": 45338,
+      "sha256": "d7b307afe4a7af770590485166b6ccb29441315a91d430703743da3f73afada5"
+    },
+    {
+      "path": "content/library/languages/uz/71b1e33fe2acf160/ui_uz.json",
+      "size": 30882,
+      "sha256": "71b1e33fe2acf160f449c999b39ad2e443e3b022b9e6a5cc3e4b7852eaff6c28"
+    },
+    {
       "path": "content/quran/ar/bf4f57b968d03f41/uthmani.txt",
       "size": 1370878,
       "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
     }
   ],
-  "signature": "A5/s1xOZqNnK3eisctgkEpY6v/XvNx2LLBJJqRfn7EwCXrh3oc4iGMUzRkVCfYOPnD21V8TRyXXtp/802NuiCg=="
+  "signature": "mHL5lKKimoLMGB2wwryliYyqWGCXRI27ulrLzIejGhwM6jQLYRhT0xxr7+1vczzf2yia6owuvFvEYJMmlR/wAg=="
 }

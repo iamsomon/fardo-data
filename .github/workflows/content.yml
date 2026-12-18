@@ -42,7 +42,7 @@ jobs:
               if name in sources and item["sha256"] != sources[name]["sha256"]:
                   raise ValueError("Edition mismatch: " + name)
           print("Validated", len(manifest["files"]), "content objects")
-          translations = {"q_en":"english_rwwad","q_ru":"russian_rwwad","q_tg":"tajik_arifi","q_uz":"uzbek_rwwad"}
+          translations = {"q_en":"english_rwwad","q_ru":"russian_rwwad","q_tg":"tajik_arifi","q_uz":"uzbek_rwwad","t_ar":"arabic_mokhtasar","t_uz":"uzbek_mokhtasar"}
           tags = {"ar":"6acf5e66-41728d","ru":"6a3d9fab-2756bb","en":"6a1eeea9-1eb137","tg":"6b1b1dd7-adeb9","uz":"6a3da15f-6f635"}
           for name in sorted(sources):
               try:

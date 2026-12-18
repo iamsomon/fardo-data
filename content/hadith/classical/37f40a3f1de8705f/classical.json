@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "status": "approved",
+  "reviewer": "Owner, reading and public data distribution",
+  "reviewedAt": "2026-12-18",
+  "version": "0.1.0",
+  "language": "ar",
+  "credit": "open-hadith-data by samt-qa; CC BY 4.0 for structure and collation",
+  "rights": "https://github.com/samt-qa/open-hadith-data/blob/v0.1.0/LICENSE-DATA.md",
+  "source": "https://github.com/samt-qa/open-hadith-data/releases/tag/v0.1.0",
+  "archiveSHA256": "7d3a5f32f9a509affbb6921b8bbeaf589261e844a1e9db2a2779ea7797f20d7d",
+  "collections": [
+    {
+      "id": "bukhari",
+      "names": {
+        "en": "Sahih al-Bukhari",
+        "ru": "Сахих аль-Бухари",
+        "ar": "صحيح البخاري",
+        "tg": "Саҳеҳи Бухорӣ",
+        "uz": "Sahih al-Buxoriy"
+      },
+      "edition": "صحيح البخاري - ط السلطانية (مصوّرة طوق النجاة)",
+      "count": 7481,
+      "sourceCount": 7481,
+      "omitted": [],
+      "sha256": "12aff8ff98dfb6cd639e2d73aeeead12e36f5527a6fe34189e1978f75eea5592",
+      "upstreamSHA256": "11e7a61b60b6745f959b1f11ab639515256810ea911b3b45a267c87a2f0db497"
+    },
+    {
+      "id": "muslim",
+      "names": {
+        "en": "Sahih Muslim",
+        "ru": "Сахих Муслима",
+        "ar": "صحيح مسلم",
+        "tg": "Саҳеҳи Муслим",
+        "uz": "Sahih Muslim"
+      },
+      "edition": "صحيح مسلم - ط التركية",
+      "count": 7733,
+      "sourceCount": 7733,
+      "omitted": [],
+      "sha256": "35da8224623af54ece9961278f9549e42da743ab3a08ae346abeaf31cffe858e",
+      "upstreamSHA256": "f269d8a88dbaf8139c45c51d82db4810085dd6ddd3ab9a25a4c6fcab698631b9"
+    },
+    {
+      "id": "abudawud",
+      "names": {
+        "en": "Sunan Abu Dawud",
+        "ru": "Сунан Абу Дауда",
+        "ar": "سنن أبي داود",
+        "tg": "Сунани Абу Довуд",
+        "uz": "Sunan Abu Dovud"
+      },
+      "edition": "سنن أبي داود - ت محيي الدين عبد الحميد",
+      "count": 5274,
+      "sourceCount": 5274,
+      "omitted": [],
+      "sha256": "ac0d8570a09d8f60b86462174b79c60ff8cfc79e9f899fc507b2cd3af1ba7e87",
+      "upstreamSHA256": "3d29baf2db1d3340e7ceff905216e49a6707b14f9c7fa52791cc3c8d5e9300b6"
+    },
+    {
+      "id": "tirmidhi",
+      "names": {
+        "en": "Jami al-Tirmidhi",
+        "ru": "Джами ат-Тирмизи",
+        "ar": "جامع الترمذي",
+        "tg": "Ҷомеъи Тирмизӣ",
+        "uz": "Jomeʼ at-Termiziy"
+      },
+      "edition": "سنن الترمذي - ت بشار",
+      "count": 4336,
+      "sourceCount": 4344,
+      "omitted": [
+        "tirmidhi:2086",
+        "tirmidhi:2088",
+        "tirmidhi:2089",
+        "tirmidhi:2153",
+        "tirmidhi:2154",
+        "tirmidhi:2161",
+        "tirmidhi:2300",
+        "tirmidhi:2439"
+      ],
+      "sha256": "4f3288d82b2789b2331c5363128e3c3a6ad2ae75d92a6a2cdb19c7c752d29b05",
+      "upstreamSHA256": "7df4e8c778da8126eb096e2cc94eff981544b30d101e266b783cd16cfbd7dab1"
+    },
+    {
+      "id": "nasai",
+      "names": {
+        "en": "Sunan al-Nasai",
+        "ru": "Сунан ан-Насаи",
+        "ar": "سنن النسائي",
+        "tg": "Сунани Насоӣ",
+        "uz": "Sunan an-Nasoiy"
+      },
+      "edition": "سنن النسائي - ط المصرية",
+      "count": 5765,
+      "sourceCount": 5765,
+      "omitted": [],
+      "sha256": "1ebe301bfa065695f28b70ab82a5313a87c80fc6f882cc2b86594e3853c3cd78",
+      "upstreamSHA256": "04734c9f18dabb1c8dbec8cd96843eb07d341beafe33108f5bd2c16a5970c8a6"
+    },
+    {
+      "id": "ibnmajah",
+      "names": {
+        "en": "Sunan Ibn Majah",
+        "ru": "Сунан Ибн Маджи",
+        "ar": "سنن ابن ماجه",
+        "tg": "Сунани Ибни Моҷа",
+        "uz": "Sunan Ibn Moja"
+      },
+      "edition": "سنن ابن ماجه - ت عبد الباقي",
+      "count": 4341,
+      "sourceCount": 4341,
+      "omitted": [],
+      "sha256": "7b3e984bf989eaa88c865c50443b6c62d4fd3d1a56ce1f3d494f73a2c951e3ba",
+      "upstreamSHA256": "b23e7dba2456f7b08eb3d0490f861e8449d15f78f14c7e2b53f3e53c5fbcfb80"
+    }
+  ]
+}

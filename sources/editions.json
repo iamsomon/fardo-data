@@ -28,12 +28,12 @@
   },
   "h_tg": {
     "publisher": "HadeethEnc.com",
-    "version": "2026-12-16",
+    "version": "2026-12-18",
     "rights": "https://hadeethenc.com/en#terms",
     "source": "https://hadeethenc.com/en/browse/download/tg/sqlite",
-    "records": 603,
-    "sha256": "1620e9409992b236da51a6e7a0b205a2f5807b8671505a96df92c9238703d724",
-    "inputSHA256": "b53ba5f0948aada24b0be6526b423de8925f96611d545f88667214eb0415caba"
+    "records": 668,
+    "sha256": "4ffcf49e5eeba54a561a65eccd9f13b643c3adf570f0635508299eac98f47a93",
+    "inputSHA256": "138634ba1e2add98871cd5912b31ef660087072ada5f59c1f2e9198e85c465c1"
   },
   "h_uz": {
     "publisher": "HadeethEnc.com",

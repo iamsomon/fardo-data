@@ -1,17 +1,22 @@
 {
   "schemaVersion": 3,
-  "revision": 2026121805,
-  "minBuild": 31,
+  "revision": 2026121806,
+  "minBuild": 32,
   "files": [
     {
-      "path": "content/library/academy/5b463f130dd9a3f0/academy.json",
-      "size": 2173,
-      "sha256": "5b463f130dd9a3f065ad45324581cfee0681da4dc3fff05430daef11ea4db992"
+      "path": "content/library/academy/a6dad3b01a116f67/academy.json",
+      "size": 2434,
+      "sha256": "a6dad3b01a116f67ed1f726c003a672044dd8e4183276e456b45efc9d922cc8a"
     },
     {
       "path": "content/library/assistant/3d000ef7eab2f9b3/assistant.json",
       "size": 15889,
       "sha256": "3d000ef7eab2f9b3c3bcbda4dfc4dc6df408026e7eb489378c1022241b17fd41"
+    },
+    {
+      "path": "content/library/books/1b2c88533a653187/books.json",
+      "size": 24,
+      "sha256": "1b2c88533a653187ec8a2bf4151d96b0efc3e77aa757378cd7dad9811c782d71"
     },
     {
       "path": "content/quran/index/0a64d75ac87887b5/chapters.json",
@@ -119,14 +124,14 @@
       "sha256": "b2624261b440d7cb99dfd2a2b9c52a8d3a12d31424164b1d922982793a6dc288"
     },
     {
-      "path": "content/library/quizzes/9debfa48cba4e7e9/quizzes.json",
-      "size": 34588,
-      "sha256": "9debfa48cba4e7e99269b19883f3b3d3165d1e8e073a284ce98cf9fe1bc93d85"
+      "path": "content/library/quizzes/18c53bdfa2ae6d72/quizzes.json",
+      "size": 34669,
+      "sha256": "18c53bdfa2ae6d729bb8da2537815972423f20d715b4ada3bbcb3e5d248da660"
     },
     {
-      "path": "content/library/ramadan/cace6f5b376b74a4/ramadan.json",
-      "size": 2180,
-      "sha256": "cace6f5b376b74a41a50c7f7c68ffcb660152e71292b424a35ca698a13be70be"
+      "path": "content/library/ramadan/92d958154de9944c/ramadan.json",
+      "size": 2375,
+      "sha256": "92d958154de9944c87eaf30ac3a480fcbb5670a5d38708548647cea246ca3aa3"
     },
     {
       "path": "content/finance/ecb/9079023569d01b17/rates.xml",
@@ -159,29 +164,29 @@
       "sha256": "a3c90c8aba4935bde78f7631416b8185d0e8119b72f0cbea9032d6f540983163"
     },
     {
-      "path": "content/library/languages/ar/4d2b4c93e548d65b/ui_ar.json",
-      "size": 37931,
-      "sha256": "4d2b4c93e548d65bf6f75b88253fb0ddf7e6604807f0281eef28ea61595bffd7"
+      "path": "content/library/languages/ar/1bdaf5643d21f905/ui_ar.json",
+      "size": 38371,
+      "sha256": "1bdaf5643d21f90561f178c590be3b513a13605bceb495f2920405217238284b"
     },
     {
-      "path": "content/library/languages/en/e4c94e3257047e2d/ui_en.json",
-      "size": 29751,
-      "sha256": "e4c94e3257047e2d240fa77db8520a92074d620066ece44be3fba2dd4adc159a"
+      "path": "content/library/languages/en/ccc660af9d083a74/ui_en.json",
+      "size": 30113,
+      "sha256": "ccc660af9d083a748f8c29723d6b59ad8c9d5a00473a8824b818edcbd0b2b1e8"
     },
     {
-      "path": "content/library/languages/ru/997d90ebdf037bb6/ui_ru.json",
-      "size": 43919,
-      "sha256": "997d90ebdf037bb6b21ada512f16566fbaf8ce4c344a0206272c3db93082e6da"
+      "path": "content/library/languages/ru/aac25d1a474e1fa7/ui_ru.json",
+      "size": 44433,
+      "sha256": "aac25d1a474e1fa715b1cef6a66a4d20c47eb58b30b5c88c124d9bd2c4865dc0"
     },
     {
-      "path": "content/library/languages/tg/d8729b80d0735fcc/ui_tg.json",
-      "size": 45733,
-      "sha256": "d8729b80d0735fcc04a1abff1df27880d63e01498822b0b0d8e82cf5fd1edbac"
+      "path": "content/library/languages/tg/701465b7f93d063c/ui_tg.json",
+      "size": 46191,
+      "sha256": "701465b7f93d063c91343a20985ba888f07a9c830c353fce7b80c7e4b654ecad"
     },
     {
-      "path": "content/library/languages/uz/16f2ec2c704c9ae9/ui_uz.json",
-      "size": 31198,
-      "sha256": "16f2ec2c704c9ae9e34d1c53928b8476c9547c084bf3c7546d3eae1134cacf2d"
+      "path": "content/library/languages/uz/563155320969e52e/ui_uz.json",
+      "size": 31567,
+      "sha256": "563155320969e52e758b8409f0205a41453bb342cac608623648c0bf5bc35cc2"
     },
     {
       "path": "content/quran/ar/bf4f57b968d03f41/uthmani.txt",
@@ -189,5 +194,5 @@
       "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
     }
   ],
-  "signature": "q9xecdomFnmiKh+H8lnZEwyh242ZVVF4sU3T78k9x6nTanhxU+0+0BZM9pkos26ioeBb0a/UUMH0Sg2YKmTMDA=="
+  "signature": "f3FJEbLqd9h8B6DDIEakiauV4zdKTBzOhJvd6SGaulUYKiHLijm6qs8C4IPEz8eM4srfL5JQp2eArcNwZVRHBQ=="
 }

@@ -25,6 +25,8 @@ jobs:
           
           manifest = json.loads(Path("manifest.json").read_bytes())
           sources = json.loads(Path("sources/editions.json").read_bytes())
+          books = None
+          documents = {}
           failures = []
           def fetch(url, limit, headers=()):
               return subprocess.check_output(["curl", "--fail", "--silent", "--show-error",
@@ -33,7 +35,7 @@ jobs:
           
           for item in manifest["files"]:
               path = item["path"]
-              if not re.fullmatch(r"content/[a-z0-9_/-]+[.](gz|bin|json|xml|txt|mp3)", path):
+              if not re.fullmatch(r"content/[a-z0-9_/-]+[.](gz|bin|json|xml|txt|mp3|pdf)", path):
                   raise ValueError("Unexpected path")
               data = Path(path).read_bytes()
               if len(data) != item["size"] or hashlib.sha256(data).hexdigest() != item["sha256"]:
@@ -41,6 +43,25 @@ jobs:
               name = Path(path).stem
               if name in sources and item["sha256"] != sources[name]["sha256"]:
                   raise ValueError("Edition mismatch: " + name)
+              if name == "books":
+                  if books is not None or not re.fullmatch(r"content/library/books/[0-9a-f]{16}/books[.]json", path):
+                      raise ValueError("Unexpected publisher book index")
+                  books = json.loads(data)
+              if path.endswith(".pdf"):
+                  if (not re.fullmatch(r"content/library/books/[0-9a-f]{16}/book_[a-z0-9_]+[.]pdf", path)
+                          or name in documents or not data.startswith(b"%PDF-")):
+                      raise ValueError("Unexpected publisher PDF: " + path)
+                  documents[name] = item["sha256"]
+          if books is None or books["format"] != 1:
+              raise ValueError("Missing publisher book index")
+          for book in books["books"]:
+              name = "book_" + book["id"]
+              if (book["status"] != "approved" or book["redistributable"] is not True
+                      or documents.get(name) != book["sha256"]):
+                  raise ValueError("Unapproved or mismatched publisher book: " + name)
+              del documents[name]
+          if documents:
+              raise ValueError("Publisher PDFs missing from book index")
           print("Validated", len(manifest["files"]), "content objects")
           translations = {"q_en":"english_rwwad","q_ru":"russian_rwwad","q_tg":"tajik_arifi","q_uz":"uzbek_rwwad","t_ar":"arabic_mokhtasar","t_uz":"uzbek_mokhtasar"}
           tags = {"ar":"6acf5e66-41728d","ru":"6a3d9fab-2756bb","en":"6a1eeea9-1eb137","tg":"6b1b1dd7-adeb9","uz":"6a3da15f-6f635"}

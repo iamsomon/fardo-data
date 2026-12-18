@@ -4,7 +4,7 @@ Offline reading and geographic data for Fardo. The signed manifest points to a c
 
 ## Catalog
 
-A single signed schema 3 manifest covers every active object. Minimum app build 35. The app verifies the signature and object digests before activating the revision. The offline copy uses exactly the same files.
+A single signed schema 3 manifest covers every active object. Minimum app build 37. The app verifies the signature and object digests before activating the revision. The offline copy uses exactly the same files.
 
 - [Academy](content/library/academy) · Three course levels and lesson order keyed by HadeethEnc categories.
 - [Library](content/library/shelves) · Reading tracks, category labels, history, encyclopedia, hadith and dua navigation. The Quran passage shelves store verse ranges for stories, supplications and selected reading.
@@ -26,3 +26,7 @@ A single signed schema 3 manifest covers every active object. Minimum app build 
 - [Prayer tables](content/prayer) and [supplementary reading](content/library) · Only approved records may be indexed. An empty index means no approved supplemental packs for that category.
 
 Binary names ending in .gz use gzip. Each reading file contains UTF-8 JSON. Cities use SQLite. The manifest contains byte sizes and full SHA-256 digests. This repository distributes public data only.
+
+## Quran recitations
+
+The signed recitation index requires build 37. It covers approved MP3Quran Hafs recitations with source and delivered hashes, chapter coverage and verse timings. The app fetches the immutable MP3 objects on demand. [Publisher terms](https://www.mp3quran.net/eng/privacy).

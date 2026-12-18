@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [manifest.json, sources/**, content/**, .github/workflows/content.yml]
+    paths: [manifest.json, sources/**, content/**, audio/**, .github/workflows/content.yml]
 permissions: {}
 jobs:
   verify:
@@ -26,6 +26,7 @@ jobs:
           manifest = json.loads(Path("manifest.json").read_bytes())
           sources = json.loads(Path("sources/editions.json").read_bytes())
           books = None
+          audio = None
           documents = {}
           failures = []
           def fetch(url, limit, headers=()):
@@ -47,6 +48,10 @@ jobs:
                   if books is not None or not re.fullmatch(r"content/library/books/[0-9a-f]{16}/books[.]json", path):
                       raise ValueError("Unexpected publisher book index")
                   books = json.loads(data)
+              if name == "quran_audio":
+                  if audio is not None or not re.fullmatch(r"content/quran/recitations/[0-9a-f]{16}/quran_audio[.]json", path):
+                      raise ValueError("Unexpected Quran audio index")
+                  audio = json.loads(data)
               if path.endswith(".pdf"):
                   if (not re.fullmatch(r"content/library/books/[0-9a-f]{16}/book_[a-z0-9_]+[.]pdf", path)
                           or name in documents or not data.startswith(b"%PDF-")):
@@ -62,6 +67,49 @@ jobs:
               del documents[name]
           if documents:
               raise ValueError("Publisher PDFs missing from book index")
+          if audio is not None:
+              if (audio.get("format") != 1 or audio.get("reading") != "hafs_an_asim"
+                      or audio.get("rights") != "https://www.mp3quran.net/eng/privacy"):
+                  raise ValueError("Unknown recitation source or format")
+              chapter_path = next(f["path"] for f in manifest["files"]
+                                  if f["path"].endswith("/chapters.json"))
+              chapters = json.loads(Path(chapter_path).read_bytes())["chapters"]
+              seen = set()
+              for recording in audio["recordings"]:
+                  reciter = recording["id"]
+                  if not re.fullmatch(r"[a-z0-9-]{1,48}", reciter):
+                      raise ValueError("Unsafe recitation ID")
+                  if set(recording["names"]) != {"ar", "en", "ru", "tg", "uz"}:
+                      raise ValueError("Missing reciter name")
+                  for track in recording["tracks"]:
+                      chapter, size, digest = track["surah"], track["size"], track["sha256"]
+                      if (not 1 <= chapter <= 114 or not 1 <= size <= 60_000_000
+                              or not re.fullmatch(r"[0-9a-f]{64}", digest)
+                              or not re.fullmatch(r"[0-9a-f]{64}", track["originalSha256"])):
+                          raise ValueError("Unverified audio object")
+                      if track["timingEdition"] not in {"v3", "v4", "v4_words"}:
+                          raise ValueError("Unverified timing edition")
+                      route = f"audio/quran/{digest[:16]}/{reciter}_{chapter:03}.mp3"
+                      if route in seen or track["path"] != route:
+                          raise ValueError("Unexpected audio path")
+                      seen.add(route)
+                      last = 0
+                      verses = {}
+                      for verse, start, end in track["cues"]:
+                          if not last <= start < end <= track["duration"]:
+                              raise ValueError("Invalid Quran audio interval")
+                          last = end
+                          if verse > 0:
+                              verses.setdefault(verse, None)
+                      if list(verses) != list(range(1, chapters[chapter - 1]["count"] + 1)):
+                          raise ValueError("Incomplete canonical verse coverage")
+                      file = Path(route)
+                      if file.is_symlink() or file.stat().st_size != size:
+                          raise ValueError(route)
+                      with file.open("rb") as stream:
+                          if hashlib.file_digest(stream, "sha256").hexdigest() != digest:
+                              raise ValueError("Audio digest mismatch: " + route)
+              print("Validated", len(seen), "Quran audio objects")
           print("Validated", len(manifest["files"]), "content objects")
           translations = {"q_en":"english_rwwad","q_ru":"russian_rwwad","q_tg":"tajik_arifi","q_uz":"uzbek_rwwad","t_ar":"arabic_mokhtasar","t_uz":"uzbek_mokhtasar"}
           tags = {"ar":"6acf5e66-41728d","ru":"6a3d9fab-2756bb","en":"6a1eeea9-1eb137","tg":"6b1b1dd7-adeb9","uz":"6a3da15f-6f635"}

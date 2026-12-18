@@ -64,12 +64,12 @@
   },
   "q_uz": {
     "publisher": "QuranEnc.com",
-    "version": "1.0.4",
-    "rights": "https://quranenc.com/en/home#terms",
-    "source": "https://quranenc.com/en/home/d/sqlite/uzbek_rwwad",
+    "version": "1.0.5",
+    "rights": "https://quranenc.com/en/browse/uzbek_rwwad/1#terms",
+    "source": "https://quranenc.com/api/v1/translation/sura/uzbek_rwwad/{sura}",
     "records": 6236,
-    "sha256": "e083775c6680980f403861a0a5ab7482183ef8411da5020d0115027fb697e066",
-    "inputSHA256": "0825e0ada23d4202b80da41b03620421634b89f2ec276ff8064111a8cb2fd8bc"
+    "sha256": "b2624261b440d7cb99dfd2a2b9c52a8d3a12d31424164b1d922982793a6dc288",
+    "inputSHA256": "f633affb3705b4440b60212066fb9897fd88f06bce2b469a2a386199512df32b"
   },
   "q_ru": {
     "publisher": "QuranEnc.com",
@@ -79,5 +79,23 @@
     "records": 6236,
     "sha256": "0a6f3e2851fb848d9841a122255068de0887e46550dc72e5206907064aa12bbd",
     "inputSHA256": "b42e1fb6d87a7cff6c7508a1ed03c13dd09dc9265a0faf6ebed98fa370e5c271"
+  },
+  "t_ar": {
+    "publisher": "QuranEnc.com",
+    "version": "1.0.0",
+    "rights": "https://quranenc.com/en/browse/arabic_mokhtasar/1#terms",
+    "source": "https://quranenc.com/api/v1/translation/sura/arabic_mokhtasar/{sura}",
+    "records": 6236,
+    "sha256": "e9d77f4cb458969c7d1d4f98d30a1fbac2cdb29499b20e46a541c81b883745bd",
+    "inputSHA256": "a1f500cc9ff2a8654223648ca88d39aaa1ff9a0de887821ad4f16f590c961cf1"
+  },
+  "t_uz": {
+    "publisher": "QuranEnc.com",
+    "version": "1.0.0",
+    "rights": "https://quranenc.com/en/browse/uzbek_mokhtasar/1#terms",
+    "source": "https://quranenc.com/api/v1/translation/sura/uzbek_mokhtasar/{sura}",
+    "records": 6236,
+    "sha256": "a3c90c8aba4935bde78f7631416b8185d0e8119b72f0cbea9032d6f540983163",
+    "inputSHA256": "6203a5b5889c1ef725fd5605c379e6bc15bf40a782758ba8f3ae0f6642f00d35"
   }
 }

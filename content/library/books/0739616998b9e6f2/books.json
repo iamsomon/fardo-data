@@ -1,0 +1,234 @@
+{
+  "format": 1,
+  "books": [
+    {
+      "id": "nawawi40_ar",
+      "section": "hadith",
+      "title": "الأربعون النووية مع زيادات ابن رجب",
+      "credit": "يحيى بن شرف النووي؛ ابن رجب؛ عبد المحسن القاسم",
+      "edition": "IslamHouse 5271, al-Qasim edition",
+      "source": "https://islamhouse.com/ar/books/5271/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 61,
+      "searchable": false,
+      "sha256": "9842f89b1d879a97af3d95673966f4ffb5071b5d0cf6b5b4e875a07e250bee15",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "id": "nawawi40_en",
+      "section": "hadith",
+      "title": "The Forty in Building Islam and the Principle Rulings",
+      "credit": "Imam al-Nawawi; additions by Ibn Rajab; verified by Abdul Muhsin al-Qasim",
+      "edition": "IslamHouse 2840922, al-Qasim English edition",
+      "source": "https://islamhouse.com/en/books/2840922/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 40,
+      "searchable": true,
+      "sha256": "e6b9915f7c46430f5c519733fdc73b07b5fbd894e5395bdb7cbcafd4cc07e2ff",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "en"
+      ]
+    },
+    {
+      "id": "nawawi40_ru",
+      "section": "hadith",
+      "title": "Сорок хадисов имама ан-Навави с дополнением до 50",
+      "credit": "Имам ан-Навави; перевод Абдуллы Нирши; издание подготовил Фарук Абу Хамид",
+      "edition": "IslamHouse 2834298, 16 May 2022",
+      "source": "https://islamhouse.com/ru/books/2834298/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 36,
+      "searchable": true,
+      "sha256": "6dde3c11d0a2b39aae4ee6801da91903a9b432c153546fc6fc40c9d14b2b9801",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "nawawi40_tg",
+      "section": "hadith",
+      "title": "Чил ҳадиси набавӣ",
+      "credit": "Яҳё ибни Шарафуддин ан-Нававӣ; тарҷумаи Абдулмутеи Наҷҷотов; Академияи илмҳои Ҷумҳурии Тоҷикистон",
+      "edition": "Dushanbe, Irfon, 2008; IslamHouse 328848",
+      "source": "https://islamhouse.com/tg/books/328848/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 62,
+      "searchable": true,
+      "sha256": "6a0db74c3ee094eae1b07829c636e6b0d8a8b18c8e9ff3ce36075cadc0fa2deb",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "tg"
+      ]
+    },
+    {
+      "id": "nawawi40_uz",
+      "section": "hadith",
+      "title": "Қирқ ҳадис шарҳи",
+      "credit": "Имом Нававий; Мустафо ал-Буғо ва Муҳиддин Мисту",
+      "edition": "Al-Wafi, translation based on eighth Arabic edition, Beirut 1995; IslamHouse 47431",
+      "source": "https://islamhouse.com/uz/books/47431/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 340,
+      "searchable": true,
+      "sha256": "1eb9c57d2e14883967db846ea355fccfa5139b9b1fd8f818c6cd687b60b7ea71",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "uz"
+      ]
+    },
+    {
+      "id": "hisn_ar",
+      "section": "dua",
+      "title": "حصن المسلم من أذكار الكتاب والسنة",
+      "credit": "سعيد بن علي بن وهف القحطاني",
+      "edition": "IslamHouse 2522, ar_Hisn_Almuslim.pdf",
+      "source": "https://islamhouse.com/ar/books/2522/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 159,
+      "searchable": false,
+      "sha256": "c9d40a91517f348bedd39d58132313007f67a2ad69631ee5db075dbbbb35d1e6",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "id": "hisn_en",
+      "section": "dua",
+      "title": "Fortress of the Muslim",
+      "credit": "Sa’id ‘Ali Wahf al-Qahtani; Osoul Center edition",
+      "edition": "IslamHouse 39062, en-fortress-of-the-muslim.pdf",
+      "source": "https://islamhouse.com/en/books/39062/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 204,
+      "searchable": true,
+      "sha256": "14fea3567b1083facb72ecc56b98994408afeb6584dad18b4a78149900ed7a17",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "en"
+      ]
+    },
+    {
+      "id": "hisn_tg",
+      "section": "dua",
+      "title": "Сипари мусалмон аз зикрҳои Китобу Суннат",
+      "credit": "Доктор Саид ибни Али ибни Ваҳфи Қаҳтонӣ; Паёми Ҳарамайн",
+      "edition": "IslamHouse 2846944, risala_tg-hisnul_muslim.pdf",
+      "source": "https://islamhouse.com/tg/books/2846944/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 146,
+      "searchable": true,
+      "sha256": "ec889df4998a5dc40f75ddd08538176fc481ab71fb1378db6955ee5c52e00277",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "tg"
+      ]
+    },
+    {
+      "id": "hisn_uz",
+      "section": "dua",
+      "title": "Мусулмон қўрғони",
+      "credit": "Саид ибн Али ибн Ваҳф ал-Қаҳтоний; Osoul Center edition",
+      "edition": "Riyadh, 1446 AH, first edition; IslamHouse 2809940",
+      "source": "https://islamhouse.com/uz/books/2809940/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 202,
+      "searchable": true,
+      "sha256": "c99060a510b8a929ebb0cd513fb7423012a9c7c8f73f5f71563ef7d07c7655f5",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18",
+      "languages": [
+        "uz"
+      ]
+    },
+    {
+      "id": "riyad_en_ar",
+      "languages": [
+        "en",
+        "ar"
+      ],
+      "section": "hadith",
+      "title": "رياض الصالحين · Riyad-us-Saliheen",
+      "credit": "Imam al-Nawawi; commentary by Hafiz Salahuddin Yusuf; translated by Muhammad Amin and Abu Usamah Al-Arabi bin Razduq",
+      "edition": "IslamHouse 290639, 13 April 2010",
+      "source": "https://islamhouse.com/en/books/290639/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 831,
+      "searchable": true,
+      "sha256": "e9ee9abcdfbeaa7be9d17e60cbbdb7e6257fc56f8a8fa14ab34043b4496872b2",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "riyad_ru_1",
+      "languages": [
+        "ru"
+      ],
+      "section": "hadith",
+      "title": "Сады праведных. Часть 1",
+      "credit": "Имам ан-Навави; перевод и примечания Владимира (Абдуллы) Михайловича Нирши",
+      "edition": "IslamHouse 65200, volume 1",
+      "source": "https://islamhouse.com/ru/books/65200/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 326,
+      "searchable": false,
+      "sha256": "ec26ea51cdbc61cf4e5ee4437ede5f4afd0e6bd6ffa4e12d16bcc78d43bf8c5d",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "riyad_ru_2",
+      "languages": [
+        "ru"
+      ],
+      "section": "hadith",
+      "title": "Сады праведных. Часть 2",
+      "credit": "Имам ан-Навави; перевод и примечания Владимира (Абдуллы) Михайловича Нирши",
+      "edition": "IslamHouse 65200, volume 2",
+      "source": "https://islamhouse.com/ru/books/65200/",
+      "rights": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+      "pages": 443,
+      "searchable": false,
+      "sha256": "8f0980798b7cdc3ffbd634207af0a6a5ae7b60210608552e1716a0e562bc38ee",
+      "status": "approved",
+      "redistributable": true,
+      "reviewer": "Owner reading and public distribution approval; engineering file and edition validation",
+      "reviewedAt": "2026-12-18"
+    }
+  ]
+}

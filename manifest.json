@@ -1,12 +1,12 @@
 {
   "schemaVersion": 3,
-  "revision": 2026121806,
-  "minBuild": 32,
+  "revision": 2026121808,
+  "minBuild": 35,
   "files": [
     {
-      "path": "content/library/academy/a6dad3b01a116f67/academy.json",
-      "size": 2434,
-      "sha256": "a6dad3b01a116f67ed1f726c003a672044dd8e4183276e456b45efc9d922cc8a"
+      "path": "content/library/academy/c17628b2fdce3b05/academy.json",
+      "size": 4568,
+      "sha256": "c17628b2fdce3b05533e8351ddef4bd7c5765ec9fcefe03ac3a30efd90ddbbb4"
     },
     {
       "path": "content/library/assistant/3d000ef7eab2f9b3/assistant.json",
@@ -14,9 +14,69 @@
       "sha256": "3d000ef7eab2f9b3c3bcbda4dfc4dc6df408026e7eb489378c1022241b17fd41"
     },
     {
-      "path": "content/library/books/1b2c88533a653187/books.json",
-      "size": 24,
-      "sha256": "1b2c88533a653187ec8a2bf4151d96b0efc3e77aa757378cd7dad9811c782d71"
+      "path": "content/library/books/c9d40a91517f348b/book_hisn_ar.pdf",
+      "size": 2269748,
+      "sha256": "c9d40a91517f348bedd39d58132313007f67a2ad69631ee5db075dbbbb35d1e6"
+    },
+    {
+      "path": "content/library/books/14fea3567b1083fa/book_hisn_en.pdf",
+      "size": 12570848,
+      "sha256": "14fea3567b1083facb72ecc56b98994408afeb6584dad18b4a78149900ed7a17"
+    },
+    {
+      "path": "content/library/books/ec889df4998a5dc4/book_hisn_tg.pdf",
+      "size": 1869545,
+      "sha256": "ec889df4998a5dc40f75ddd08538176fc481ab71fb1378db6955ee5c52e00277"
+    },
+    {
+      "path": "content/library/books/c99060a510b8a929/book_hisn_uz.pdf",
+      "size": 3209217,
+      "sha256": "c99060a510b8a929ebb0cd513fb7423012a9c7c8f73f5f71563ef7d07c7655f5"
+    },
+    {
+      "path": "content/library/books/9842f89b1d879a97/book_nawawi40_ar.pdf",
+      "size": 351334,
+      "sha256": "9842f89b1d879a97af3d95673966f4ffb5071b5d0cf6b5b4e875a07e250bee15"
+    },
+    {
+      "path": "content/library/books/e6b9915f7c46430f/book_nawawi40_en.pdf",
+      "size": 1555488,
+      "sha256": "e6b9915f7c46430f5c519733fdc73b07b5fbd894e5395bdb7cbcafd4cc07e2ff"
+    },
+    {
+      "path": "content/library/books/6dde3c11d0a2b39a/book_nawawi40_ru.pdf",
+      "size": 489565,
+      "sha256": "6dde3c11d0a2b39aae4ee6801da91903a9b432c153546fc6fc40c9d14b2b9801"
+    },
+    {
+      "path": "content/library/books/6a0db74c3ee094ea/book_nawawi40_tg.pdf",
+      "size": 721191,
+      "sha256": "6a0db74c3ee094eae1b07829c636e6b0d8a8b18c8e9ff3ce36075cadc0fa2deb"
+    },
+    {
+      "path": "content/library/books/1eb9c57d2e148839/book_nawawi40_uz.pdf",
+      "size": 2744601,
+      "sha256": "1eb9c57d2e14883967db846ea355fccfa5139b9b1fd8f818c6cd687b60b7ea71"
+    },
+    {
+      "path": "content/library/books/e9ee9abcdfbeaa7b/book_riyad_en_ar.pdf",
+      "size": 6647408,
+      "sha256": "e9ee9abcdfbeaa7be9d17e60cbbdb7e6257fc56f8a8fa14ab34043b4496872b2"
+    },
+    {
+      "path": "content/library/books/ec26ea51cdbc61cf/book_riyad_ru_1.pdf",
+      "size": 1739231,
+      "sha256": "ec26ea51cdbc61cf4e5ee4437ede5f4afd0e6bd6ffa4e12d16bcc78d43bf8c5d"
+    },
+    {
+      "path": "content/library/books/8f0980798b7cdc3f/book_riyad_ru_2.pdf",
+      "size": 2025843,
+      "sha256": "8f0980798b7cdc3ffbd634207af0a6a5ae7b60210608552e1716a0e562bc38ee"
+    },
+    {
+      "path": "content/library/books/0739616998b9e6f2/books.json",
+      "size": 10387,
+      "sha256": "0739616998b9e6f24bdfab7a18d9624ef47c3fd5b5008e14b1dff7438ab4c2ce"
     },
     {
       "path": "content/quran/index/0a64d75ac87887b5/chapters.json",
@@ -124,9 +184,9 @@
       "sha256": "b2624261b440d7cb99dfd2a2b9c52a8d3a12d31424164b1d922982793a6dc288"
     },
     {
-      "path": "content/library/quizzes/18c53bdfa2ae6d72/quizzes.json",
-      "size": 34669,
-      "sha256": "18c53bdfa2ae6d729bb8da2537815972423f20d715b4ada3bbcb3e5d248da660"
+      "path": "content/library/quizzes/1fb32e0766002628/quizzes.json",
+      "size": 34694,
+      "sha256": "1fb32e0766002628f62dd3cd256a388527fa0ff4ef00476dd328d4362b871af8"
     },
     {
       "path": "content/library/ramadan/92d958154de9944c/ramadan.json",
@@ -164,29 +224,29 @@
       "sha256": "a3c90c8aba4935bde78f7631416b8185d0e8119b72f0cbea9032d6f540983163"
     },
     {
-      "path": "content/library/languages/ar/1bdaf5643d21f905/ui_ar.json",
-      "size": 38371,
-      "sha256": "1bdaf5643d21f90561f178c590be3b513a13605bceb495f2920405217238284b"
+      "path": "content/library/languages/ar/074c9c9148abfbe5/ui_ar.json",
+      "size": 38484,
+      "sha256": "074c9c9148abfbe5e61f24378d903be962665e4cd488c93b1a4b67e1bb897cba"
     },
     {
-      "path": "content/library/languages/en/ccc660af9d083a74/ui_en.json",
-      "size": 30113,
-      "sha256": "ccc660af9d083a748f8c29723d6b59ad8c9d5a00473a8824b818edcbd0b2b1e8"
+      "path": "content/library/languages/en/6c387dac4eb1aca7/ui_en.json",
+      "size": 30187,
+      "sha256": "6c387dac4eb1aca78db1e483802420f138d14edaba1830fc72d417a71726ef60"
     },
     {
-      "path": "content/library/languages/ru/aac25d1a474e1fa7/ui_ru.json",
-      "size": 44433,
-      "sha256": "aac25d1a474e1fa715b1cef6a66a4d20c47eb58b30b5c88c124d9bd2c4865dc0"
+      "path": "content/library/languages/ru/3ffb1b52a3754e2a/ui_ru.json",
+      "size": 44589,
+      "sha256": "3ffb1b52a3754e2ab9c531d06cb552799db5a11b877b5be95c9df92e401a90e1"
     },
     {
-      "path": "content/library/languages/tg/701465b7f93d063c/ui_tg.json",
-      "size": 46191,
-      "sha256": "701465b7f93d063c91343a20985ba888f07a9c830c353fce7b80c7e4b654ecad"
+      "path": "content/library/languages/tg/f019e4c53a3a0110/ui_tg.json",
+      "size": 46323,
+      "sha256": "f019e4c53a3a0110b44d791b837e1356954df5ebcd545c3779647bf65d23733a"
     },
     {
-      "path": "content/library/languages/uz/563155320969e52e/ui_uz.json",
-      "size": 31567,
-      "sha256": "563155320969e52e758b8409f0205a41453bb342cac608623648c0bf5bc35cc2"
+      "path": "content/library/languages/uz/f1ad768e41e9bb81/ui_uz.json",
+      "size": 31652,
+      "sha256": "f1ad768e41e9bb8163e0df5361f0a94f8d68cb6aa89308a1f2a83b3670186970"
     },
     {
       "path": "content/quran/ar/bf4f57b968d03f41/uthmani.txt",
@@ -194,5 +254,5 @@
       "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
     }
   ],
-  "signature": "f3FJEbLqd9h8B6DDIEakiauV4zdKTBzOhJvd6SGaulUYKiHLijm6qs8C4IPEz8eM4srfL5JQp2eArcNwZVRHBQ=="
+  "signature": "hehGx+gWx8Q5TseYX2Z6cgaihFodDLo/nj2pf8bUc/UhgZYcUHwvGOBv1oyoklsb4i45CIICcbgAAz2ur8EoBA=="
 }
